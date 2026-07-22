@@ -50,4 +50,4 @@ Features:
     make build_lib    # Build only the shared library
     make build_exec   # Build only the executable (requires the library in build/)
 ```
- After a successful build, everything you need will be located in the `build/` directory.
+  After a successful build, everything you need will be located in the `build/` directory.
